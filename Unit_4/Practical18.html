@@ -1,47 +1,70 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Table Tags/Elements</title>
+    <title>Nested Table and Images</title>
 </head>
 <body>
-  <h1>Table Tags</h1>
-  
-  <table>
-    <tr>
-      <th>Roll No</th>
-      <th>
-        Name
-      </th>
-      <th>Class</th>
-    </tr>
-    <tr>
-      <td>01</td>
-      <td>Amol</td>
-      <td>2nd year</td>
-    </tr>
-    <tr>
-      <td>02</td>
-      <td>Ram</td>
-      <td>3rd Year</td>
-    </tr>
-    <tr>
-      <td>02</td>
-      <td>Ram</td>
-      <td>3rd Year</td>
-    </tr>
-    <tr>
-      <td>02</td>
-      <td>Ram</td>
-      <td>3rd Year</td>
-    </tr>
-    <tr>
-      <td>02</td>
-      <td>Ram</td>
-      <td>3rd Year</td>
-    </tr>
 
-  </table>
+    <h2 align="center">Student Information</h2>
+
+    <table border="2" width="80%" align="center"
+           cellpadding="10">
+        <tr>
+            <th>Student Details</th>
+            <th>Subjects</th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="/Assets/student.jpg"
+                     width="120"
+                     height="120"
+                     alt="Student Image">
+
+                <br><br>
+                Name: Rahul Sharma<br>
+                Roll No: 101
+            </td>
+
+            <td>
+                <!-- Nested Table -->
+                <table border="1" width="100%"
+                       cellpadding="8">
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+
+                    <tr>
+                        <td>HTML</td>
+                        <td>85</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>90</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>88</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <b>College Information</b><br>
+                <img src="/Assets/college.jpg"
+                     width="200"
+                     height="100"
+                     alt="College Image">
+            </td>
+        </tr>
+
+    </table>
+
 </body>
 </html>
